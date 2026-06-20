@@ -1,0 +1,19 @@
+name = "course-platform-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+APP_ORIGIN = "https://your-domain.com"
+SUPABASE_URL = "https://YOUR_PROJECT.supabase.co"
+STRIPE_SUCCESS_URL = "https://your-domain.com/#/dashboard"
+STRIPE_CANCEL_URL = "https://your-domain.com/#/courses"
+
+# 使用 `wrangler secret put NAME` 设置以下密钥：
+# SUPABASE_SERVICE_ROLE_KEY
+# STRIPE_SECRET_KEY
+# STRIPE_WEBHOOK_SECRET
+# CLOUDFLARE_ACCOUNT_ID
+# CLOUDFLARE_STREAM_TOKEN
+# RESEND_API_KEY
+# EMAIL_FROM
+# ADMIN_EMAIL
